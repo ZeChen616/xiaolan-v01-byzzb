@@ -1,6 +1,6 @@
 # 小榄中学v0.1 by z²b
 
-中山市小榄中学 3D 校园导览游戏，在线体验：https://zechen616.github.io/xiaolan-v01/
+中山市小榄中学 3D 校园导览游戏，在线体验：https://zechen616.github.io/xiaolan-v01-byzzb/
 
 - 作者：zzb（网名方冽）
 - 协助开发：方冽的奶龙（Muse）
